@@ -1,5 +1,5 @@
 [project]
-name = "open-xiaoai-luna"
+name = "qusheng-xiaoai-rebrain"
 version = "1.0.0"
 description = "Pure-Python tuned server for Xiaomi Smart Speaker Pro (OH2P/LX06) on top of Open-XiaoAI: far-field KWS+AGC, 4ch Subband AEC barge-in, LUNA_LED_V4 arbiter, and zero-overlap dual-assistant switching."
 readme = "README.md"
