@@ -1,0 +1,25 @@
+# Secrets & local runtime state
+.env
+.env.*
+!.env.example
+.luna_device.json
+*.log
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Large VAD/KWS model binaries (download from idootop/open-xiaoai releases; see xiaozhi/models/README.md)
+xiaozhi/models/*.onnx
+xiaozhi/models/*.model
+xiaozhi/models/tokens.txt
+
+# OS / editor / local workflow scratch
+.DS_Store
+.vscode/
+.idea/
+.p11/

@@ -1,0 +1,23 @@
+[project]
+name = "open-xiaoai-luna"
+version = "1.0.0"
+description = "Pure-Python tuned server for Xiaomi Smart Speaker Pro (OH2P/LX06) on top of Open-XiaoAI: far-field KWS+AGC, 4ch Subband AEC barge-in, LUNA_LED_V4 arbiter, and zero-overlap dual-assistant switching."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=2.0.0",
+    "onnxruntime>=1.20.0",
+    "opuslib-next>=1.1.4",
+    "pyaudio>=0.2.14",
+    "pypinyin>=0.54.0",
+    "requests>=2.32.0",
+    "sentencepiece>=0.2.0",
+    "sherpa-onnx>=1.12.0",
+    "websockets>=15.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
